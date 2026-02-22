@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VITAL - Jugos Naturales Cold Pressed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #f97316 0%, #eab308 50%, #84cc16 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 50%, #ecfdf5 100%);
+        }
+        .juice-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .juice-card:hover {
+            transform: translateY(-10px) rotate(2deg);
+        }
+        .smoothie-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .bottle-shadow {
+            filter: drop-shadow(0 25px 50px rgba(0,0,0,0.15));
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-orange-400 to-green-500 rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">V</span>
+                    </div>
+                    <span class="font-bold text-2xl tracking-tighter text-gray-900">VITAL</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#productos" class="text-gray-600 hover:text-orange-500 font-medium transition-colors">Productos</a>
+                    <a href="#proceso" class="text-gray-600 hover:text-orange-500 font-medium transition-colors">Proceso</a>
+                    <a href="#beneficios" class="text-gray-600 hover:text-orange-500 font-medium transition-colors">Beneficios</a>
+                    <a href="#contacto" class="text-gray-600 hover:text-orange-500 font-medium transition-colors">Contacto</a>
+                </div>
+                <button class="bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-orange-500 transition-all transform hover:scale-105">
+                    Ordenar Ahora
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-orange-100/50 to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/60 backdrop-blur rounded-full border border-orange-200">
+                    <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                    <span class="text-sm font-medium text-gray-700">100% Natural • Cold Pressed</span>
+                </div>
+                
+                <h1 class="serif text-6xl lg:text-8xl font-bold leading-tight text-gray-900">
+                    Pureza que se <span class="gradient-text">siente</span>
+                </h1>
+                
+                <p class="text-xl text-gray-600 max-w-lg leading-relaxed">
+                    Jugos prensados en frío elaborados con frutas y verduras frescas. Sin aditivos, sin azúcar añadida, solo nutrientes vitales.
+                </p>
+                
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-gray-900 text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-orange-500 transition-all transform hover:scale-105 shadow-xl hover:shadow-2xl">
+                        Ver Colección
+                    </button>
+                    <button class="bg-white text-gray-900 px-8 py-4 rounded-full font-semibold text-lg border-2 border-gray-200 hover:border-orange-500 transition-all">
+                        Conoce el Proceso
+                    </button>
+                </div>
+                
+                <div class="flex items-center gap-8 pt-8 border-t border-gray-200">
+                    <div>
+                        <p class="text-3xl font-bold text-gray-900">15+</p>
+                        <p class="text-sm text-gray-500">Sabores únicos</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-gray-900">48h</p>
+                        <p class="text-sm text-gray-500">Frescura garantizada</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-gray-900">0%</p>
+                        <p class="text-sm text-gray-500">Conservadores</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative">
+                <div class="smoothie-float">
+                    <img src="https://kimi-web-img.moonshot.cn/img/i0.wp.com/21d83a608740efb01f4961f84e39d6f37d67f3ea.jpg" 
+                         alt="Jugos Naturales VITAL" 
+                         class="w-full max-w-lg mx-auto bottle-shadow rounded-3xl">
+                </div>
+                <!-- Decorative elements -->
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-orange-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse"></div>
+                <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-green-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse" style="animation-delay: 2s"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="productos" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="serif text-5xl font-bold text-gray-900 mb-4">Nuestra Colección</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Cada botella es una explosión de nutrientes diseñada para diferentes momentos de tu día.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="juice-card group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-3xl bg-gradient-to-b from-orange-50 to-white p-8 h-96 flex flex-col items-center justify-center">
+                        <img src="https://kimi-web-img.moonshot.cn/img/thumbs.dreamstime.com/89e54d7552ea4f0786e032e739d6763c7795b115.jpg" 
+                             alt="Sunrise Detox" 
+                             class="w-48 h-auto object-contain transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold">TOP</div>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Sunrise Detox</h3>
+                        <p class="text-gray-500 mb-4">Naranja, zanahoria, cúrcuma y jengibre</p>
+                        <div class="flex items-center justify-center gap-4">
+                            <span class="text-2xl font-bold text-gray-900">$8.50</span>
+                            <button class="bg-gray-100 hover:bg-orange-500 hover:text-white text-gray-900 px-6 py-2 rounded-full font-medium transition-all">
+                                Añadir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="juice-card group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-3xl bg-gradient-to-b from-green-50 to-white p-8 h-96 flex flex-col items-center justify-center">
+                        <img src="https://kimi-web-img.moonshot.cn/img/media.gettyimages.com/64cef71998ab7a157037ff49ca7bd29c4dcee261.jpg" 
+                             alt="Green Vitality" 
+                             class="w-48 h-auto object-contain transform group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="mt-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Green Vitality</h3>
+                        <p class="text-gray-500 mb-4">Espinaca, kale, manzana verde y limón</p>
+                        <div class="flex items-center justify-center gap-4">
+                            <span class="text-2xl font-bold text-gray-900">$9.00</span>
+                            <button class="bg-gray-100 hover:bg-green-500 hover:text-white text-gray-900 px-6 py-2 rounded-full font-medium transition-all">
+                                Añadir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="juice-card group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-3xl bg-gradient-to-b from-red-50 to-white p-8 h-96 flex flex-col items-center justify-center">
+                        <img src="https://kimi-web-img.moonshot.cn/img/media.istockphoto.com/e099f96fd948852c32a9cf4df8020c6bbdbffb2f.jpg" 
+                             alt="Berry Boost" 
+                             class="w-48 h-auto object-contain transform group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="mt-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Berry Boost</h3>
+                        <p class="text-gray-500 mb-4">Arándanos, frambuesas, remolacha y chia</p>
+                        <div class="flex items-center justify-center gap-4">
+                            <span class="text-2xl font-bold text-gray-900">$9.50</span>
+                            <button class="bg-gray-100 hover:bg-red-500 hover:text-white text-gray-900 px-6 py-2 rounded-full font-medium transition-all">
+                                Añadir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="proceso" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <img src="https://kimi-web-img.moonshot.cn/img/static.dezeen.com/71556880ee2614a8652e29f02e7aef371cbc5d03.jpg" 
+                         alt="Proceso Cold Pressed" 
+                         class="rounded-3xl shadow-2xl w-full">
+                    <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl">
+                        <p class="text-4xl font-bold text-orange-500">100%</p>
+                        <p class="text-gray-600">Natural</p>
+                    </div>
+                </div>
+                
+                <div class="space-y-8">
+                    <h2 class="serif text-5xl font-bold text-gray-900">El arte del Cold Press</h2>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Utilizamos prensas hidráulicas de alta presión para extraer cada gota de nutrientes sin generar calor, preservando enzimas y vitaminas esenciales.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4 items-start">
+                            <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-orange-600 font-bold">1</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-900">Selección Premium</h4>
+                                <p class="text-gray-600">Frutas y verduras orgánicas de agricultores locales</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4 items-start">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-green-600 font-bold">2</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-900">Prensado en Frío</h4>
+                                <p class="text-gray-600">Extracción lenta a baja temperatura para máxima nutrición</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4 items-start">
+                            <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-yellow-600 font-bold">3</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-900">Envase Inmediato</h4>
+                                <p class="text-gray-600">Botellas de vidrio oscuro para preservar la frescura</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Banner -->
+    <section id="beneficios" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-orange-500 rounded-2xl mx-auto flex items-center justify-center text-3xl">🍊</div>
+                    <h3 class="font-bold text-xl">100% Natural</h3>
+                    <p class="text-gray-400">Sin concentrados ni aditivos artificiales</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-green-500 rounded-2xl mx-auto flex items-center justify-center text-3xl">⚡</div>
+                    <h3 class="font-bold text-xl">Máxima Nutrición</h3>
+                    <p class="text-gray-400">Conservamos todas las enzimas vivas</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-yellow-500 rounded-2xl mx-auto flex items-center justify-center text-3xl">♻️</div>
+                    <h3 class="font-bold text-xl">Sostenible</h3>
+                    <p class="text-gray-400">Envases retornables y compostables</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-red-500 rounded-2xl mx-auto flex items-center justify-center text-3xl">🚚</div>
+                    <h3 class="font-bold text-xl">Delivery Fresco</h3>
+                    <p class="text-gray-400">Entrega en 24h manteniendo la cadena de frío</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-gradient-to-r from-orange-400 to-yellow-400 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23ffffff\" fill-opacity=\"0.1\"%3E%3Cpath d=\"M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-20"></div>
+        
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center relative z-10">
+            <h2 class="serif text-5xl font-bold text-white mb-6">¿Listo para revitalizar tu día?</h2>
+            <p class="text-xl text-white/90 mb-8">Únete a nuestro programa de suscripción y recibe tus jugos favoritos cada semana con un 15% de descuento.</p>
+            
+            <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                <input type="email" placeholder="Tu correo electrónico" 
+                       class="flex-1 px-6 py-4 rounded-full text-gray-900 focus:outline-none focus:ring-4 focus:ring-white/30">
+                <button class="bg-gray-900 text-white px-8 py-4 rounded-full font-bold hover:bg-gray-800 transition-all transform hover:scale-105">
+                    Suscribirme
+                </button>
+            </form>
+            
+            <p class="text-white/70 text-sm mt-4">Cancela en cualquier momento. Sin compromisos.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 bg-gradient-to-br from-orange-400 to-green-500 rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold">V</span>
+                        </div>
+                        <span class="font-bold text-xl tracking-tighter">VITAL</span>
+                    </div>
+                    <p class="text-gray-600">Jugos prensados en frío que nutren cuerpo y mente desde 2024.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Productos</h4>
+                    <ul class="space-y-2 text-gray-600">
+                        <li><a href="#" class="hover:text-orange-500 transition-colors">Jugos Detox</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition-colors">Smoothies</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition-colors">Shots de Inmunidad</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition-colors">Packs Semanales</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Empresa</h4>
+                    <ul class="space-y-2 text-gray-600">
+                        <li><a href="#" class="hover:text-orange-500 transition-colors">Nuestra Historia</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition-colors">Sostenibilidad</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition-colors">Prensa</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Síguenos</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-orange-500 hover:text-white transition-all">IG</a>
+                        <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-orange-500 hover:text-white transition-all">FB</a>
+                        <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-orange-500 hover:text-white transition-all">TK</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">© 2024 VITAL Jugos Naturales. Todos los derechos reservados.</p>
+                <div class="flex gap-6 text-sm text-gray-500">
+                    <a href="#" class="hover:text-gray-900">Política de Privacidad</a>
+                    <a href="#" class="hover:text-gray-900">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
